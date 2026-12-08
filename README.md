@@ -6,9 +6,9 @@ subscribes to the mods you are missing through Steam, and starts DayZ with them.
 It passes each mod as a short link (`C:\t\a`, `C:\t\b`, ...) instead of its full
 Workshop path, so servers with very long mod lists still fit on DayZ's command line.
 
-It also un-reverses the mod list, so that mods who overwrite another mods pbo's can 
-load on the client in the same order as the server, preventing some bugs that stop
-certain mod-lists from working.
+It also un-reverses the mod list, so that mods who overwrite another mods pbo's
+(mostly maps) can load on the client in the same order as the server, preventing 
+some bugs that stop certain mod-lists from working.
 
 It also has a feature for a longer server description, using a mod from the 
 workshop if the server runs a mod with Σ (sigma, ALT+228) in the name.
