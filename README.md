@@ -10,6 +10,9 @@ It also un-reverses the mod list, so that mods who overwrite another mods pbo's 
 load on the client in the same order as the server, preventing some bugs that stop
 certain mod-lists from working.
 
+It also has a feature for a longer server description, using a mod from the 
+workshop if the server runs a mod with Σ (sigma, ALT+228) in the name.
+
 ## Download
 
 Get `sigmalaunch.exe` from the [latest release](../../releases/latest) and run it.
